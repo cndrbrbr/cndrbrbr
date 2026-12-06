@@ -19,7 +19,6 @@ Sparx
 ---
 | Status | Name| Comment |
 |---|---|---|
-
 |🛠️|[sparx_xmi_write](https://github.com/cndrbrbr/sparx_xmi_write) |dirty xmi writing sparx xmi from excel |
 
 ---
@@ -45,7 +44,7 @@ SV
 | Status | Name| Comment |
 |---|---|---|
 |✅|svsw | Analysis Software for court cases |
-|✅|<img src="logos/speechy.svg" width="20" height="20" alt="" align="top"> speechy | Lokaler PDF-Vorleser (Piper, OCR, WAV/MP3-Export) und Spracherkennung (Whisper) für Windows |
+|✅|<img src="logos/speechy.svg" width="20" height="20" alt="" align="top"> [speechy](https://github.com/cndrbrbr/speechy) | Lokaler PDF-Vorleser (Piper, OCR, WAV/MP3-Export) und Spracherkennung (Whisper) für Windows |
 
 ---
 School
@@ -68,9 +67,19 @@ MINECRAFT
 |✅|<img src="https://raw.githubusercontent.com/cndrbrbr/cavecompass/main/logo.svg" width="20" height="20" alt="" align="top"> [cavecompass](https://github.com/cndrbrbr/cavecompass) | Spigot plugin: a compass that points to the nearest big open cave or to a cluster of any block (e.g. bee nests), with adjustable search radius and a live up/down hint — Minecraft 1.21.11 and 26.3 |
 |✅|<img src="https://raw.githubusercontent.com/cndrbrbr/geomaptools/master/logo.svg" width="20" height="20" alt="" align="top"> [geomaptools](https://github.com/cndrbrbr/geomaptools) | Minecraft Spigot plugin for geo/map building tools (OSM import, image map, trail tools) — Minecraft 1.21.11 and 26.3 |
 |✅|[webscriptcraft](https://github.com/cndrbrbr/webscriptcraft) |Minecraft build Programming IDE with 3D visualization |
+|✅|[cubbermine](https://github.com/cndrbrbr/cubbermine) |Minecraft hosting on Kubernetes (K3s): moving the Docker Compose infrastructure to a shared cluster — planning phase |
 |✅|[mineback](https://github.com/cndrbrbr/mineback) |Minecraft backup infrastructure |
 |🛠️|[prometheus4spigot](https://github.com/cndrbrbr/prometheus4spigot) |Minecraft status export for grafana (more params!) |
 |🛠️|[theDocks](https://github.com/cndrbrbr/theDocks) |my way to containerize minecraft |
+|✅|[minecraftUtils](https://github.com/cndrbrbr/minecraftUtils) |small and useful scripts, e.g. tntscan: find TNT (or other blocks) directly in the world files, read-only |
+|✅|[meckhub](https://github.com/cndrbrbr/meckhub) |MeckHub: entrance world for the lobby server — mannequins and a compass menu lead to the games |
+|✅|[buildcontest](https://github.com/cndrbrbr/buildcontest) |Buildcontest game for Minecraft Spigot 26.3 |
+|✅|[inigresso](https://github.com/cndrbrbr/inigresso) |Territory game plugin for Spigot 26.3: three factions capture portals, link them and span fields |
+|🛠️|[vapvp](https://github.com/cndrbrbr/vapvp) |VaPvP: Varo with a PvP focus — teams of two, one life, shrinking border, fully automatic rounds (Spigot 26.3) |
+|✅|[BlockWatch](https://github.com/cndrbrbr/BlockWatch) |Logs block changes and player actions (who built/broke what, TNT, fire, lava) — logging and statistics, no rollback |
+|✅|[correctness](https://github.com/cndrbrbr/correctness) |Chat watchdog: blocks insults and swear words, punishes with warning and jail (Spigot 26.3) |
+|🛠️|[securitycam](https://github.com/cndrbrbr/securitycam) |SecurityCams: surveillance camera plugin — camera positions, live views in game and in the browser |
+|🛠️|[bedwars](https://github.com/cndrbrbr/bedwars) |Bedwars — not started yet |
 |🛠️| 2Do |easy (core) protect|
 |🛠️| 2Do |easy rights admin gui|
 
@@ -85,6 +94,7 @@ MISC
 |✅ |[neo4jDock](https://github.com/cndrbrbr/neo4jDock) |Docker-compose environment for Dashboard-Programming and service|
 |✅ |[omasys](https://github.com/cndrbrbr/omasys) |Self-hosted family communication system for elderly relatives: photos, messages, video calls, morning greeting |
 |✅ |[caddy-proxy](https://github.com/cndrbrbr/caddy-proxy) |Shared Caddy reverse proxy (Let's Encrypt) for codefield.de services |
+|🛠️ |[mapsport](https://github.com/cndrbrbr/mapsport) |not started yet |
  
 
 <!--
