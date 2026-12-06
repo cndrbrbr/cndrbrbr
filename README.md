@@ -79,7 +79,7 @@ MINECRAFT
 |✅|[BlockWatch](https://github.com/cndrbrbr/BlockWatch) |Logs block changes and player actions (who built/broke what, TNT, fire, lava) — logging and statistics, no rollback |
 |✅|[correctness](https://github.com/cndrbrbr/correctness) |Chat watchdog: blocks insults and swear words, punishes with warning and jail (Spigot 26.3) |
 |🛠️|[securitycam](https://github.com/cndrbrbr/securitycam) |SecurityCams: surveillance camera plugin — camera positions, live views in game and in the browser |
-|🛠️|[bedwars](https://github.com/cndrbrbr/bedwars) |Bedwars — not started yet |
+|🛠️|[bedwars](https://github.com/cndrbrbr/bedwars) |Bedwars game plugin for Spigot 26.3 — planned |
 |🛠️| 2Do |easy (core) protect|
 |🛠️| 2Do |easy rights admin gui|
 
@@ -94,7 +94,7 @@ MISC
 |✅ |[neo4jDock](https://github.com/cndrbrbr/neo4jDock) |Docker-compose environment for Dashboard-Programming and service|
 |✅ |[omasys](https://github.com/cndrbrbr/omasys) |Self-hosted family communication system for elderly relatives: photos, messages, video calls, morning greeting |
 |✅ |[caddy-proxy](https://github.com/cndrbrbr/caddy-proxy) |Shared Caddy reverse proxy (Let's Encrypt) for codefield.de services |
-|🛠️ |[mapsport](https://github.com/cndrbrbr/mapsport) |not started yet |
+|🛠️ |[mapsport](https://github.com/cndrbrbr/mapsport) |Geo/OSM map tool, companion to geomaptools — planned |
  
 
 <!--
