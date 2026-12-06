@@ -64,7 +64,7 @@ MINECRAFT
 |✅|[StudendcontrolsServer](https://github.com/cndrbrbr/StudendcontrolsServer) | A small app to avoid students using putty for controlling the minecraft workshop server.|
 |✅|<img src="logos/javascript.svg" width="20" height="20" alt="" align="top"> [javascriptMinecraftWorkshopServer](https://github.com/cndrbrbr/javascriptMinecraftWorkshopServer) |Sets up a complete Environment for teaching Javascript Programming by writing Programs for building houses. Webcertificate, IDE and Minecraft Server (Spigot 26.3 with script4kids, cavecompass and geomaptools) included see: https://codefield.de|
 |✅|<img src="https://raw.githubusercontent.com/cndrbrbr/Script4kids/main/logo.svg" width="20" height="20" alt="" align="top"> [script4kids](https://github.com/cndrbrbr/Script4kids) |new scriptcraft plugin for the kids of the K.A.G. Meckenheim — releases for Minecraft 1.21.11 and 26.3|
-|✅|[minecraftDash](https://github.com/cndrbrbr/minecraftDash) |grafana overview of the Minecraft-Servers see https://meckminecraft.de|
+|✅|<img src="logos/meckminecraft.svg" width="20" height="20" alt="" align="top"> [minecraftDash](https://github.com/cndrbrbr/minecraftDash) |grafana overview of the Minecraft-Servers see https://meckminecraft.de|
 |✅|<img src="https://raw.githubusercontent.com/cndrbrbr/cavecompass/main/logo.svg" width="20" height="20" alt="" align="top"> [cavecompass](https://github.com/cndrbrbr/cavecompass) | Spigot plugin: a compass that points to the nearest big open cave or to a cluster of any block (e.g. bee nests), with adjustable search radius and a live up/down hint — Minecraft 1.21.11 and 26.3 |
 |✅|<img src="https://raw.githubusercontent.com/cndrbrbr/geomaptools/master/logo.svg" width="20" height="20" alt="" align="top"> [geomaptools](https://github.com/cndrbrbr/geomaptools) | Minecraft Spigot plugin for geo/map building tools (OSM import, image map, trail tools) — Minecraft 1.21.11 and 26.3 |
 |✅|[webscriptcraft](https://github.com/cndrbrbr/webscriptcraft) |Minecraft build Programming IDE with 3D visualization |
@@ -73,7 +73,7 @@ MINECRAFT
 |🛠️|[prometheus4spigot](https://github.com/cndrbrbr/prometheus4spigot) |Minecraft status export for grafana (more params!) |
 |🛠️|[theDocks](https://github.com/cndrbrbr/theDocks) |my way to containerize minecraft |
 |✅|[minecraftUtils](https://github.com/cndrbrbr/minecraftUtils) |small and useful scripts, e.g. tntscan: find TNT (or other blocks) directly in the world files, read-only |
-|✅|[meckhub](https://github.com/cndrbrbr/meckhub) |MeckHub: entrance world for the lobby server — mannequins and a compass menu lead to the games, see https://meckminecraft.de/spiele.html |
+|✅|<img src="logos/meckminecraft.svg" width="20" height="20" alt="" align="top"> [meckhub](https://github.com/cndrbrbr/meckhub) |MeckHub: entrance world for the lobby server — mannequins and a compass menu lead to the games, see https://meckminecraft.de/spiele.html |
 |✅|<img src="logos/buildcontest.svg" width="20" height="20" alt="" align="top"> [buildcontest](https://github.com/cndrbrbr/buildcontest) |Buildcontest game for Minecraft Spigot 26.3 |
 |✅|<img src="logos/inigresso.svg" width="20" height="20" alt="" align="top"> [inigresso](https://github.com/cndrbrbr/inigresso) |Territory game plugin for Spigot 26.3: three factions capture portals, link them and span fields |
 |🛠️|<img src="logos/vapvp.svg" width="20" height="20" alt="" align="top"> [vapvp](https://github.com/cndrbrbr/vapvp) |VaPvP: Varo with a PvP focus — teams of two, one life, shrinking border, fully automatic rounds (Spigot 26.3) |
